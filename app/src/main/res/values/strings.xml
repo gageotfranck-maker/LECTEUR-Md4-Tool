@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MDS D460</string>
+
+    <string name="btn_read">Lire</string>
+    <string name="btn_erase">Effacer</string>
+    <string name="btn_clone">Cloner</string>
+    <string name="btn_write">Préparer l\'écriture</string>
+    <string name="share">Partager</string>
+
+    <string name="section_write">Écriture</string>
+    <string name="section_dump">Contenu du tag (adresse · hexa · ASCII)</string>
+    <string name="hint_address">Adresse de départ (0 à 1999)</string>
+    <string name="hint_data">Données à écrire</string>
+    <string name="rb_text">Texte</string>
+    <string name="rb_hex">Hexa</string>
+    <string name="chk_serial">Rester en mode écriture (programmer plusieurs tags à la suite)</string>
+    <string name="info_placeholder">Aucun tag lu</string>
+
+    <string name="mode_read">LECTURE : approchez un tag MDS D460 du dos du téléphone</string>
+    <string name="mode_write">ÉCRITURE de %1$d octet(s) à l\'adresse %2$d : approchez le tag</string>
+    <string name="mode_erase">EFFACEMENT (2000 octets à 00) : approchez le tag</string>
+    <string name="mode_clone">CLONAGE du tag %1$s : approchez le tag cible</string>
+
+    <string name="tag_found">Tag détecté, ne bougez plus…</string>
+    <string name="writing">Écriture… %1$d / %2$d octets</string>
+    <string name="read_ok">Lecture OK (2000 octets)</string>
+    <string name="write_ok">Écriture OK et vérifiée : %1$d octet(s) à l\'adresse %2$d</string>
+    <string name="erase_ok">Tag effacé et vérifié</string>
+    <string name="clone_ok">Clonage terminé et vérifié</string>
+    <string name="error_prefix">Erreur : %1$s</string>
+    <string name="tag_lost">tag retiré trop tôt. Maintenez-le immobile contre l\'antenne NFC.</string>
+    <string name="not_iso15693">ce tag n\'est pas ISO 15693 (NfcV).</string>
+    <string name="verify_failed">la relecture ne correspond pas aux données écrites.</string>
+
+    <string name="bad_address">Adresse invalide (0 à 1999)</string>
+    <string name="nothing_to_write">Rien à écrire</string>
+    <string name="too_long">Trop long : %1$d octet(s) maximum à cette adresse</string>
+    <string name="no_dump">Lisez d\'abord un tag</string>
+    <string name="confirm_erase">Effacer les 2000 octets du prochain tag présenté ? Cette action est définitive.</string>
+    <string name="confirm_clone">Copier le contenu du tag %1$s sur le prochain tag présenté ? Son contenu actuel sera écrasé.</string>
+
+    <string name="no_nfc">Ce téléphone n\'a pas de NFC.</string>
+    <string name="nfc_off">Le NFC est désactivé. Activez-le pour lire les tags.</string>
+    <string name="open_settings">Paramètres NFC</string>
+</resources>
